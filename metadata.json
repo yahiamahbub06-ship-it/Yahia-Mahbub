@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Analyzer",
+  "description": "Upload a photo and let Gemini provide a detailed analysis and description of its contents. This tool leverages advanced image understanding capabilities to give you insights into any picture.",
+  "requestFramePermissions": []
+}
